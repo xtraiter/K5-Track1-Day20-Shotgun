@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | 1 | Activation 7 ngày | % người học (đã lọc test/UAT, có ít nhất một dấu vết) hoàn thành core action của cả Preclass lần đầu trong 7 ngày kể từ dấu vết đầu tiên | 04 (`cac_doan_da_xem`) + 03 (`do_dai_giay`); 05 (`kieu`, `cau_hoc_vien_viet`); 07 (`so_lan_nho_nhan_xet`) | Outcome (dấu vết gần nhất) | Đo lúc người học lần đầu thật sự nhận giá trị, không phải lúc đăng nhập |
 | 2 | Tỷ lệ xem hết video | % cặp người × video có phần đã phát (đoạn trùng tính một lần) ≥ 80% độ dài | 04 (`cac_doan_da_xem`), 03 (`do_dai_giay`) | Outcome (dấu vết gần nhất) | Metric riêng của tính năng Video; dùng phần đã phát thay vì `video_ended` |
-| 3 | Tỷ lệ tin tự viết với AI | % tin gửi AI không phải câu app tự điền (bôi đen slide, "Vì sao mình chọn sai") | 05 (`cau_hoc_vien_viet`) | Output | Metric riêng của Trợ giảng AI; tách hỏi chủ động khỏi bấm nút (~24% tin là bấm nút) |
+| 3 | Tỷ lệ tin tự viết với AI | % tin gửi AI không phải câu app tự điền (bôi đen slide, "Vì sao mình chọn sai") | 05 (`cau_hoc_vien_viet`) | Output | Metric riêng của Trợ giảng AI; tách hỏi chủ động khỏi bấm nút. Tỷ lệ tin bấm nút: 24,4% trên toàn bộ data (539/2.213); **31,8%** trong phạm vi tính của dashboard (526/1.656, đã lọc `dev`, từ 07/10). Chênh vì cả 526 tin bấm nút của người học thật đều sau 07/10, còn tin tháng 9 toàn là tự gõ. Từ đây trở đi dùng số 31,8% |
 | 4 | Tỷ lệ tin đào sâu | % tin (mẫu 300 tin đã gắn nhãn) có nhãn A là `hoi_sau` hoặc `neu_y_rieng` | 05 + nhãn Chặng 3 (`labels.csv`) | Outcome (dấu vết gần nhất) | Đo "AI đã giúp người học nghĩ tiếp", không chỉ "AI đã trả lời" |
 | 5 | Tỷ lệ dùng Sổ hiểu bài và viết lại | Trong người hoạt động từ 17/11: % viết ít nhất 1 ý; trong số ý đã viết: % ý có `so_lan_nho_nhan_xet` ≥ 2 | 07 (`ma_hv`, `so_lan_nho_nhan_xet`), 08 (`thoi_diem_vn`) | Output (viết) / Outcome (viết lại) | Metric riêng của Sổ hiểu bài; mẫu số chỉ tính từ ngày ra mắt cho công bằng |
 | 6 | Độ rộng | % người hoạt động trong tuần dùng ít nhất 2 trong 3 tính năng | 04, 05, 08 | Output | Engagement theo góc độ rộng |
@@ -14,6 +14,8 @@
 | 8 | Tỷ lệ hỏi lại cùng câu | % tin có `lan_hoi_thu_ve_cung_cau` ≥ 1 (trong các tin có ghi cột này) | 05 (`lan_hoi_thu_ve_cung_cau`) | Chỉ số canh chừng | Nếu đội đẩy "tương tác với AI" lên mà AI trả lời kém, người học phải hỏi lại: số này sẽ tăng |
 
 **Activation:** sự kiện bắt đầu = dấu vết hành vi đầu tiên của người học (lần đầu `video_opened`, gửi tin, hoặc mở sổ), **không** dùng `ngay_tao_tai_khoan` vì tài khoản được tạo hàng loạt khi nhập danh sách lớp · sự kiện activation = lần đầu, với cùng một ngày học, vừa xem ≥ 80% một video vừa có một hành động tự tạo ra ý (tin tự viết hoặc trả lời bạn học AI, hoặc ý trong sổ được viết lại sau nhận xét) · khung thời gian = 7 ngày (một nhịp tuần).
+
+**Lưu ý · activation đang dùng bản tạm.** Core Action Card ở Chặng 1 coi "hành động tự tạo ra ý" là tin có nhãn A `hoi_sau` hoặc `neu_y_rieng`. Nhãn này chỉ có cho mẫu 300 tin ở Chặng 3, không đủ để tính cho từng người. Vì vậy con số 13,9% trên dashboard dùng **tin tự viết bất kỳ** (bỏ tin bấm nút) làm dấu vết thay thế. Bản tạm này **tính rộng hơn** core action: tin cộc lốc ("hi", "ok") cũng được tính, nên 13,9% là **mức trần**, activation thật thấp hơn. Sau Chặng 3, dùng tỷ lệ `coc_loc` và `ngoai_bai` trong mẫu để ước lượng phần cần trừ đi.
 
 **Retention (6 thành phần):**
 1. Ai: người học thật (đã lọc test, UAT, nội bộ) đã activation.
@@ -179,3 +181,7 @@ Tính trên tương tác chủ động qua khung chat (`05_tutor_chat.csv`, ghi 
 | 3 | Từ 17/11, **37,0% mở sổ nhưng chỉ 8,7% viết**; ngày 27/11 vọt lên 45 người mở. Người viết sổ có mở video ≥ 2 ngày: 74,1% so với 59,2%. Kiểm **giả thuyết 3: chưa đủ data** | Chỉ 27 người viết, mới có 2 tuần; người chăm vốn hay viết sổ; 27/11 có thể do lớp nhắc | Hỏi đội lớp có nhắc dùng sổ ngày 27/11 không; theo dõi thêm 2–3 tuần; **lưu đánh giá "Hiểu tốt" của Snoop thành một cột** để đo outcome thật |
 
 Giả thuyết ở Bước 1 được kiểm: **H1 đúng hướng** (trả lời bạn học AI: 58,0% cặp xem hết so với 39,8%, nhưng chỉ 41 người); **H2 đúng hướng** (69,7% so với 42,1%, là tương quan); **H3 chưa đủ data** (27 người).
+
+**Vì sao H2, H3 không dùng metric Retention tuần (metric 7):** retention chỉ tính trên 76 người đã activation và đủ thời gian quan sát, nên chia theo nhóm "có / không tự hỏi" thì mỗi nhóm quá ít người. H2 vì vậy dùng "có mở video ở ≥ 2 tuần khác nhau" trên cả 591 người hoạt động. H3 dùng "mở video ≥ 2 ngày từ 17/11", vì sổ mới có 2 tuần nên đếm theo tuần không đủ kỳ.
+
+**Giới hạn của H2:** người hoạt động càng nhiều tuần thì càng có nhiều dịp gõ câu hỏi. Vì vậy có thể chính việc quay lại làm tăng khả năng tự hỏi, chứ không phải tự hỏi làm người học quay lại. Muốn tách hai chiều này, chỉ xét tin tự viết trong **tuần đầu** của mỗi người, rồi so tỷ lệ có mở video ở các tuần **sau** đó.

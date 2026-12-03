@@ -1,0 +1,149 @@
+18 nguyên tắc tương tác người và AI của Microsoft là gì?
+A2A là gì, và Agent Card dùng để làm gì?
+AI chấm AI là gì, khi nào tin được?
+Agent tự chủ hiện làm được nhiệm vụ dài cỡ nào?
+Agent tự chủ khác agent phản ứng ở chỗ nào?
+Agent tự lấy ngữ cảnh lúc cần (just-in-time) là gì?
+Agent ở Level 2 khác Level 1 ở chỗ nào?
+Agentic RAG là gì, và đổi lại phải trả giá gì?
+Augmented LLM khác chatbot thường ở chỗ nào?
+Automation bias là gì, và vì sao người duyệt hay bấm duyệt hết?
+Ba loại dữ liệu của agent đi vào context bằng những đường nào?
+Ba loại lỗi của một hệ thống chạy theo xác suất là gì?
+Ba lớp phòng vệ đầu vào, công cụ, đầu ra khác nhau ra sao?
+Ba mức giải pháp áp vào chăm sóc khách hàng thì ra sao?
+Build, Boost và Buy khác nhau thế nào?
+Bài toán báo cáo tuần nên theo dõi những chỉ số đầu vào nào?
+Bùng nổ tổ hợp là gì, và vì sao nó khiến AI chạm trần lần đầu?
+Bốn bậc tự chủ của một agent khác nhau thế nào?
+Bốn lỗi thiết kế hay gặp ở supervisor và worker là gì?
+Bốn thành phần giao diện mới cho AI là gì?
+Causal mask chặn cái gì, và vì sao lúc huấn luyện vẫn cần nó?
+Chain-of-thought khác ReAct thế nào?
+Chain-of-thought là gì, và vì sao nó giúp model đúng hơn?
+ChatGPT, Google Dịch, Midjourney và bộ lọc thư rác nằm ở đâu trên bản đồ AI?
+Chi phí chìm và hiệu ứng neo khác nhau ra sao?
+Chi phí của sản phẩm AI khác phần mềm thường ở đâu?
+Chia việc lúc chạy khác chạy song song ở điểm nào?
+Chưa từng đo thì lấy số hiện trạng ở đâu?
+Cloudflare AI Gateway có những tính năng gì cho dự phòng?
+Construct validity là gì, và kiểm nó thế nào?
+Context rot là gì, và đoạn gây nhiễu ảnh hưởng thế nào?
+Các trường đại học dạy đánh giá model thế nào?
+Câu hỏi mơ hồ thì viết lại trước khi tìm bằng những cách nào?
+Có nên để LLM tự gom và đặt tên kiểu lỗi không?
+DSPy tự động tối ưu prompt như thế nào?
+Data cascade là gì, và vì sao nó thường đến muộn?
+Data engineering đã đi qua bốn thời kỳ nào?
+Dynamic few-shot chọn ví dụ theo đầu vào như thế nào?
+Dựng bộ test phủ đủ bốn đường đi thế nào?
+Eval Plan được dựng từ Problem Statement thế nào?
+Evaluation cho sản phẩm AI gồm những việc gì?
+F1 score kết hợp precision và recall thế nào?
+Framework dựng agent giúp gì, và che mất những gì?
+Goals, non-goals và chỉ số ba tầng trong PRD là gì?
+Goals, non-goals và chỉ số ba tầng trong PRD là gì? Wizard of Oz MVP là gì, khi nào nên dùng? Viết ngưỡng chất lượng cho tính năng rủi ro cao thế nào?
+Hai tài liệu mâu thuẫn nhau thì model nên xử lý thế nào?
+Hiện tượng “lost in the middle” là gì?
+Human-in-the-loop nên đặt ở những bước nào?
+Human-in-the-loop, on-the-loop và tiebreaker khác nhau thế nào?
+Hệ nhiều agent thường hỏng ở những chỗ nào?
+Indirect prompt injection qua tài liệu tìm về là gì?
+Just-in-time retrieval khác nạp sẵn dữ liệu ra sao?
+Khi một worker hỏng, supervisor nên tổng hợp thế nào?
+Khi nào chatbot có tra cứu tài liệu là đủ, chưa cần agent?
+Khi nào gọi công cụ song song, khi nào phải nối tiếp?
+Khi nào không cần tìm kiếm, cứ nạp cả kho vào prompt?
+Khi nào mình nên đặt temperature bằng 0?
+Khi nào nên cho AI hỏi lại thay vì tự hành động?
+Khi nào nên cho nhiều model bỏ phiếu cho cùng một việc?
+Khi nào nên dùng reasoning model thay vì model thường?
+Khi nào nên gọi nhiều tool song song?
+Khi nào thì nên để model cầm lái thay cho code?
+Kiến trúc medallion với bronze, silver, gold là gì?
+Kỹ thuật 5 Whys hoạt động thế nào?
+LangGraph biểu diễn agent bằng đồ thị trạng thái thế nào?
+Late chunking là gì, và khác Contextual Retrieval ở đâu?
+Lost in the Middle là gì, và mình tránh nó ra sao?
+Làm sao để thử một model trên dữ liệu của chính mình?
+MAST phân loại lỗi của hệ nhiều agent thế nào?
+MCP bản 2026-07-28 “phi trạng thái” nghĩa là gì?
+MCP khác A2A ở điểm nào?
+MCP là gì, và vì sao đóng gói tool thành MCP server?
+Memory của agent có những rủi ro nào?
+Microsoft HAX Toolkit và Google PAIR Guidebook là gì?
+Multi-head attention khác gì so với chỉ có một head?
+Multi-head attention khác gì so với chỉ có một head? Causal mask chặn cái gì, và vì sao lúc huấn luyện vẫn cần nó?
+Một MCP server hoạt động ra sao?
+Một bộ test cho prompt nên có những loại câu nào?
+Một hệ thống gọi model ở cả sáu bước. Như vậy đã là agent chưa?
+Một lượt gọi AI trong sản phẩm tốn những gì?
+Một tổng đài bấm phím nằm ở mức nào, vì sao?
+Mục III Config của 12-factor app nói gì?
+Nguyên tắc đặc quyền tối thiểu áp vào agent thế nào?
+North Star Metric là gì, và chọn nó thế nào?
+Nên chèn bước duyệt của con người vào những chỗ nào?
+Nên tóm tắt hội thoại cũ thế nào để không mất ý quan trọng?
+Năm kiểu lỗi thường gặp của agent ReAct là gì?
+OWASP Top 10 cho ứng dụng LLM 2025 gồm những mục nào? Danh sách OWASP cho ứng dụng agentic khác gì bản cho LLM?
+OWASP Top 10 cho ứng dụng LLM gồm những gì?
+Orchestrator-workers khác agent ở chỗ nào?
+Overlap giữa hai đoạn liền kề nên đặt bao nhiêu?
+Parent chunking và sentence-window khác nhau thế nào?
+Phân loại sai ở bước rẽ nhánh thì hậu quả là gì?
+Pipeline, debate và hierarchical là những cách tổ chức nào?
+Precision@k và MRR đo điều gì?
+Princeton HAL tìm ra gì khi đọc log của agent?
+Prompt caching giảm chi phí như thế nào?
+Prompt caching và Batch API giảm chi phí token thế nào?
+Prompt chaining và routing là gì?
+Prompt injection là rủi ro gì với một hệ thống AI?
+Prompting đã thay đổi thế nào từ 2020 đến nay?
+Query, Key, Value trong attention là gì?
+RLHF dùng đánh giá của con người để dạy model như thế nào?
+RNN là gì và nó vướng ở đâu mà Transformer giải quyết được?
+RNN vướng ở đâu mà Transformer giải quyết được?
+RNN vướng ở đâu mà Transformer giải quyết được? ChatGPT, Google Dịch, Midjourney và bộ lọc thư rác nằm ở đâu trên bản đồ AI?
+Ranh giới tin cậy giữa các agent là gì?
+Routing và orchestrator-workers khác nhau ra sao?
+Self-Consistency và Tree-of-Thought là gì?
+Shadow deployment khác canary ở điểm nào?
+Streaming hoạt động thế nào, và khi nào nên dùng?
+Streaming hoạt động thế nào, và khi nào nên dùng? Top_p bằng 0,9 nghĩa là gì? Làm sao để thử một model trên dữ liệu của chính mình?
+Sub-agent giúp tiết kiệm ngữ cảnh như thế nào?
+Supervisor có cần là model lớn nhất không?
+System prompt cho agent production gồm những phần nào?
+System prompt có thể chèn biến động, như ngày hôm nay, ra sao?
+Temperature và top-p thật ra đang chỉnh cái gì?
+Temperature và top-p thật ra đang chỉnh cái gì? Prompting đã thay đổi thế nào từ 2020 đến nay? Context rot là gì?
+Thí nghiệm Othello-GPT cho thấy điều gì về việc model có "hiểu" hay không?
+Tool đọc và tool ghi khác nhau ở mức rủi ro nào?
+Top-k và top-p khác temperature ở chỗ nào?
+Top_p bằng 0,9 nghĩa là gì?
+Trí nhớ ngắn hạn và dài hạn của agent khác nhau thế nào?
+Trích dẫn sai rơi vào loại ticket nào, và bạn biết bằng cách nào?
+Trạng thái chung và truyền thông điệp khác nhau thế nào?
+Tách phần chắc chắn khỏi phần xác suất trong một bài toán là gì?
+Tự host một model 32B cần bao nhiêu GPU?
+Viết lời hướng dẫn hệ thống cho agent thế nào cho tốt?
+Viết ngưỡng chất lượng cho tính năng rủi ro cao thế nào?
+Viết thin spec cho một tính năng AI gồm những gì?
+Vì sao chatbot hay đưa con số từ dữ liệu cũ?
+Vì sao demo chạy tốt vẫn chưa đủ để đưa vào vận hành?
+Vì sao hệ thống chạy thật hay dùng cách kết hợp?
+Vì sao không đổi code mà sản phẩm AI vẫn đổi hành vi?
+Vì sao lọc và khử trùng lặp thường thắng việc thêm dữ liệu?
+Vì sao lỗi của agent lại cộng dồn qua từng bước?
+Vì sao lỗi lan nhanh hơn khi không có agent điều phối?
+Vì sao người dùng thường không biết viết prompt cho tốt?
+Vì sao phải kiểm tra kỹ một skill lấy từ nguồn lạ?
+Vì sao tiếng Việt thường tốn nhiều token hơn tiếng Anh?
+Vì sao tên tool nên là động từ cộng danh từ?
+Vì sao viết hoa toàn bộ không giúp model nghe lời hơn?
+Vòng lặp thiết kế lấy con người làm trung tâm gồm những bước nào?
+Vòng đời một sản phẩm AI gồm những giai đoạn nào?
+Vừa bảo “ngắn gọn”, vừa bắt “giải thích chi tiết từng bước”."  Vì sao 2 phrase này có sự mâu thuẫn khi đặt system prompt?
+Wizard of Oz MVP là gì, khi nào nên dùng?
+hia việc lúc chạy khác chạy song song ở điểm nào?
+ompting đã thay đổi thế nào từ 2020 đến nay?
+Đọc bao nhiêu trace là đủ cho phân tích lỗi?

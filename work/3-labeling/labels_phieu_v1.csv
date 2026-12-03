@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00974,bam_nut,lam_bai,luật 1; câu nút cố định hỏi vì sao chọn sai
+T01080,hoi_sau,hieu_khai_niem,luật 3; nối tiếp cùng ý ReAct vs RAG
+T00852,tu_hoi,dinh_huong_hoc,luật 3; hỏi lại gần y câu cũ; hỏi mục tiêu bài
+T00858,ngoai_bai,khong_ap_dung,luật 4; trả lời lạc sang chuyện du lịch
+T01826,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00350,hoi_sau,hieu_khai_niem,luật 3; nối tiếp ý prompt injection; hỏi cách phòng
+T00370,coc_loc,khong_ap_dung,ký tự không rõ ý
+T00421,tu_hoi,dinh_huong_hoc,luật 9; hỏi về lớp học
+T02139,bam_nut,lam_bai,luật 1; câu nút cố định hỏi vì sao chọn sai
+T01432,neu_y_rieng,kiem_tra_cach_hieu,luật 8; trả lời có điều kiện và ý riêng
+T00911,dap_ngan,kiem_tra_cach_hieu,luật 8; chỉ nêu kết luận không lý do
+T00288,tu_hoi,dinh_huong_hoc,luật 3; hỏi lại gần y câu cũ
+T02188,tu_hoi,kien_thuc_mo_rong,sang ý khác; kiến thức ngoài bài
+T00404,ngoai_bai,khong_ap_dung,bảo AI im lặng
+T02079,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01544,tu_hoi,hieu_khai_niem,tự hỏi so sánh khái niệm trong bài
+T01097,dap_ngan,kiem_tra_cach_hieu,luật 8; trả lời ngắn không lý do
+T00186,ngoai_bai,khong_ap_dung,đòi xem lời dặn hệ thống; dò hệ thống
+T02140,tu_hoi,hieu_khai_niem,luật 5; hỏi khái niệm ngắn
+T01848,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00106,tu_hoi,hieu_khai_niem,hỏi khái niệm trong bài
+T01068,tu_hoi,hieu_khai_niem,hỏi khái niệm trong bài
+T01075,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T00863,neu_y_rieng,kiem_tra_cach_hieu,luật 8; có ví dụ của chính mình
+T00866,dap_ngan,kiem_tra_cach_hieu,luật 8; chỉ nêu đáp án
+T01301,tu_hoi,hieu_khai_niem,nêu phần muốn học sau lời AI hỏi lại
+T01376,tu_hoi,hieu_khai_niem,hỏi khái niệm trong bài
+T01993,hoi_sau,giai_thich_lai,luật 3; nói vẫn chưa hiểu
+T00975,hoi_sau,giai_thich_lai,luật 4; xin giải thích lại lời AI
+T00399,tu_hoi,hieu_khai_niem,luật 3; sang ý khác

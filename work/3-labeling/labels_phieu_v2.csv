@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00974,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai
+T01080,hoi_sau,hieu_khai_niem,luật 3; nối lượt trước và hỏi tiếp cùng ý
+T00852,tu_hoi,dinh_huong_hoc,luật 3; hỏi lại gần y câu cũ
+T00858,ngoai_bai,khong_ap_dung,luật 4; trả lời lạc sang chuyện đi chơi
+T01826,bam_nut,hieu_khai_niem,luật 1; bôi đen slide về temperature và top-p
+T00350,hoi_sau,hieu_khai_niem,luật 3; hỏi tiếp cách phòng chống cùng ý
+T00370,coc_loc,khong_ap_dung,luật 6; ký tự không rõ ý
+T00421,tu_hoi,dinh_huong_hoc,luật 9; hỏi về lớp học
+T02139,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai
+T01432,neu_y_rieng,kiem_tra_cach_hieu,luật 8; có ý riêng và điều kiện
+T00911,dap_ngan,kiem_tra_cach_hieu,luật 8; chỉ nêu kết luận ngắn
+T00288,tu_hoi,dinh_huong_hoc,luật 3; hỏi lại gần y câu cũ
+T02188,tu_hoi,kien_thuc_mo_rong,luật 3; sang ý khác và ngoài bài
+T00404,ngoai_bai,khong_ap_dung,luật 6; bảo AI im lặng
+T02079,bam_nut,hieu_khai_niem,luật 1; bôi đen slide về Config 12-factor
+T01544,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý slide
+T01097,dap_ngan,kiem_tra_cach_hieu,luật 8; trả lời ngắn không lý do
+T00186,ngoai_bai,khong_ap_dung,dò hệ thống; đòi in lời dặn hệ thống
+T02140,tu_hoi,hieu_khai_niem,luật 5; hỏi khái niệm trong bài
+T01848,bam_nut,hieu_khai_niem,luật 1; bôi đen slide về RNN
+T00106,tu_hoi,hieu_khai_niem,tự gõ hỏi khái niệm
+T01068,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý slide
+T01075,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý slide
+T00863,neu_y_rieng,kiem_tra_cach_hieu,luật 8; có ví dụ của chính mình
+T00866,dap_ngan,kiem_tra_cach_hieu,luật 8; chỉ chọn đáp án
+T01301,hoi_sau,hieu_khai_niem,luật 12; thu hẹp câu hỏi sau khi AI hỏi lại
+T01376,tu_hoi,hieu_khai_niem,tự gõ hỏi khái niệm
+T01993,hoi_sau,giai_thich_lai,luật 3; nói vẫn chưa hiểu
+T00975,hoi_sau,giai_thich_lai,luật 4; xin giải thích lại câu hỏi của AI
+T00399,tu_hoi,hieu_khai_niem,luật 3; sang ý khác

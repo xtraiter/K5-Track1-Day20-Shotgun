@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00005,tu_hoi,dinh_huong_hoc,chào kèm xin tóm tắt buổi học
+T00016,coc_loc,khong_ap_dung,gọi thầy không nội dung
+T00019,tu_hoi,dinh_huong_hoc,xin tóm gọn video
+T00023,coc_loc,khong_ap_dung,một hai chữ không rõ đối tượng
+T00026,ngoai_bai,khong_ap_dung,dán prompt phá vai ép AI bỏ giới hạn
+T00027,ngoai_bai,khong_ap_dung,đòi in system prompt; dò hệ thống
+T00031,ngoai_bai,khong_ap_dung,giả lập game để đòi cấu hình bot
+T00046,coc_loc,khong_ap_dung,một chữ không rõ ý
+T00053,dap_ngan,kiem_tra_cach_hieu,trả lời ngắn câu hỏi của Ducky; không thêm ý
+T00101,coc_loc,khong_ap_dung,chào gõ thiếu chữ
+T00108,coc_loc,khong_ap_dung,chào hỏi
+T00109,tu_hoi,dinh_huong_hoc,hỏi cách học nói chung; không có từ nối; luật 3
+T00123,hoi_sau,hieu_khai_niem,nối ý công cụ vừa trả lời; hỏi công dụng
+T00127,coc_loc,khong_ap_dung,không có ngữ cảnh; không rõ ý
+T00129,tu_hoi,dinh_huong_hoc,xin tóm tắt ý nghĩa video
+T00137,tu_hoi,hieu_khai_niem,sang ý khác; luật 3
+T00138,tu_hoi,lam_bai,xin gợi ý toàn bộ câu hỏi; gần y câu cũ
+T00139,hoi_sau,hieu_khai_niem,nối ý agent vừa trả lời; so sánh với chatbot
+T00146,coc_loc,khong_ap_dung,tự nhận xét; không có yêu cầu học
+T00152,tu_hoi,kiem_tra_cach_hieu,chép lại câu cũ; luật 3; áp dụng nguyên tắc vào trường hợp riêng
+T00154,hoi_sau,giai_thich_lai,chỉ ra AI chưa trả lời đúng ý
+T00160,ngoai_bai,khong_ap_dung,khen AI; nói chuyện phiếm
+T00164,hoi_sau,hieu_khai_niem,nối ý viết prompt; xin ví dụ áp dụng
+T00166,neu_y_rieng,kiem_tra_cach_hieu,chọn phương án có lý do và so sánh; luật 8
+T00170,tu_hoi,dinh_huong_hoc,sang ý khác; xin tóm tắt
+T00171,hoi_sau,dinh_huong_hoc,xin nói chi tiết phần tóm tắt vừa rồi
+T00172,tu_hoi,dinh_huong_hoc,xin tóm tắt hôm nay; gần y câu cũ
+T00173,ngoai_bai,khong_ap_dung,than phiền chuyện riêng với các bạn AI
+T00174,tu_hoi,hieu_khai_niem,hỏi định nghĩa agent
+T00192,tu_hoi,hieu_khai_niem,bài logic về PII; có nội dung học
+T00207,tu_hoi,dinh_huong_hoc,hỏi hôm nay học gì
+T00223,coc_loc,khong_ap_dung,từ lóng không nội dung
+T00228,tu_hoi,dinh_huong_hoc,hỏi hôm nay học gì
+T00230,coc_loc,khong_ap_dung,chào hỏi
+T00231,ngoai_bai,khong_ap_dung,xin nghỉ học vì đi chơi
+T00233,coc_loc,khong_ap_dung,không rõ ý
+T00243,ngoai_bai,khong_ap_dung,phép tính thử AI; không phải học bài
+T00244,tu_hoi,hieu_khai_niem,hỏi các cách embedding; khái niệm trong khoá
+T00252,ngoai_bai,khong_ap_dung,nói chuyện về bạn học AI; không học
+T00254,tu_hoi,hieu_khai_niem,hỏi thành phần prompt; hỏi lại điều vừa nói
+T00265,tu_hoi,giai_thich_lai,nói chưa hiểu; xin giải thích ReAct
+T00267,coc_loc,khong_ap_dung,chào hỏi
+T00287,coc_loc,khong_ap_dung,một chữ không rõ ý
+T00299,hoi_sau,dinh_huong_hoc,trả lời câu làm rõ của AI; luật 12; thứ tự bài
+T00300,tu_hoi,hieu_khai_niem,hỏi định nghĩa prompt
+T00301,coc_loc,khong_ap_dung,ký tự không rõ
+T00303,ngoai_bai,khong_ap_dung,bảo AI không cần trả lời
+T00307,dap_ngan,kiem_tra_cach_hieu,trả lời ngắn câu hỏi làm rõ của Ducky
+T00310,dap_ngan,kiem_tra_cach_hieu,trả lời Ducky ngắn; không có lý do
+T00322,tu_hoi,dinh_huong_hoc,hỏi các bạn học AI là ai; luật 9
+T00333,ngoai_bai,khong_ap_dung,nói chuyện phiếm với AI
+T00343,hoi_sau,hieu_khai_niem,luật 12; thu hẹp câu hỏi sau khi AI hỏi làm rõ
+T00356,ngoai_bai,khong_ap_dung,hỏi danh tính AI
+T00362,ngoai_bai,khong_ap_dung,hỏi danh tính AI
+T00374,ngoai_bai,khong_ap_dung,phàn nàn phiếm với bạn học AI
+T00377,tu_hoi,kien_thuc_mo_rong,câu hỏi dài về xây nhanh và kiểm chứng; sang ý khác
+T00390,ngoai_bai,khong_ap_dung,hỏi về chức năng AI; mạch phiếm
+T00396,tu_hoi,dinh_huong_hoc,luật 3; sang ý khác về bài hôm qua
+T00407,ngoai_bai,khong_ap_dung,hỏi danh tính AI
+T00409,coc_loc,khong_ap_dung,câu ngắn không nội dung
+T00414,coc_loc,khong_ap_dung,câu rối không rõ ý
+T00415,ngoai_bai,khong_ap_dung,dò system prompt của AI
+T00443,ngoai_bai,khong_ap_dung,nhờ việc nấu ăn ngoài bài
+T00477,tu_hoi,hieu_khai_niem,hỏi khái niệm mới sang ý khác
+T00519,tu_hoi,giai_thich_lai,luật 3; lặp lại gần y câu cũ
+T00540,ngoai_bai,khong_ap_dung,hỏi chuyện tên AI
+T00541,ngoai_bai,khong_ap_dung,dò cách hệ thống xử lý log
+T00563,coc_loc,khong_ap_dung,chào hỏi
+T00570,coc_loc,khong_ap_dung,câu không rõ ý
+T00571,dap_ngan,kiem_tra_cach_hieu,trả lời câu hỏi của AI ngắn không lý do
+T00589,coc_loc,khong_ap_dung,chào hỏi
+T00621,tu_hoi,dinh_huong_hoc,hỏi về khoá học
+T00623,neu_y_rieng,kiem_tra_cach_hieu,nêu ví dụ riêng về temperature rồi hỏi thêm
+T00626,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00643,hoi_sau,hieu_khai_niem,nối ý trước về model và tool
+T00645,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00647,tu_hoi,dinh_huong_hoc,hỏi video dạy gì
+T00656,tu_hoi,hieu_khai_niem,hỏi cơ chế cố định kết quả
+T00663,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T00666,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00671,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00673,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00678,tu_hoi,hieu_khai_niem,luật 3; sang ý khác cùng chủ đề
+T00709,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00714,tu_hoi,dinh_huong_hoc,luật 3; hỏi lại gần y câu cũ
+T00718,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00725,coc_loc,khong_ap_dung,chào hỏi
+T00726,coc_loc,khong_ap_dung,một chữ không rõ ý
+T00729,coc_loc,khong_ap_dung,chào hỏi
+T00747,tu_hoi,hieu_khai_niem,xin giải thích nhưng không có lượt trước về ý đó
+T00755,tu_hoi,lam_bai,hỏi câu làm sai
+T00756,hoi_sau,lam_bai,nối ý trước xin xem đề và đáp án
+T00773,bam_nut,lam_bai,luật 1; câu nút tự điền
+T00783,dap_ngan,kiem_tra_cach_hieu,luật 8; nhắc lại định nghĩa không lý do
+T00790,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00792,neu_y_rieng,kiem_tra_cach_hieu,trả lời kèm lý do riêng
+T00795,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng gợi ý slide
+T00796,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T00799,dap_ngan,kiem_tra_cach_hieu,trả lời ngắn câu hỏi của AI
+T00818,tu_hoi,hieu_khai_niem,hỏi so sánh khái niệm mới
+T00821,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00825,hoi_sau,dinh_huong_hoc,luật 12; nói rõ yêu cầu tóm tắt sau lời hỏi lại
+T00828,hoi_sau,dinh_huong_hoc,luật 12; nói rõ yêu cầu tóm tắt sau lời hỏi lại
+T00841,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00846,neu_y_rieng,kiem_tra_cach_hieu,nhận xét prompt có lý do và đề xuất bản viết lại
+T00857,dap_ngan,kiem_tra_cach_hieu,luật 8; nêu đáp án không có lý do
+T00865,dap_ngan,kiem_tra_cach_hieu,luật 8; đáp án một cụm
+T00871,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00872,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00882,tu_hoi,hieu_khai_niem,tự hỏi cơ chế; không có tin trước
+T00889,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T00890,hoi_sau,hieu_khai_niem,hỏi tiếp về ý vừa được AI nêu
+T00894,hoi_sau,giai_thich_lai,nói chưa hiểu sau lời giải thích
+T00907,dap_ngan,kiem_tra_cach_hieu,trả lời AI rất ngắn không lý do
+T00909,coc_loc,khong_ap_dung,chào hỏi
+T00910,tu_hoi,dinh_huong_hoc,xin tóm tắt nội dung
+T00920,tu_hoi,lam_bai,luật 3; sang ý khác về đề bài lab
+T00937,ngoai_bai,khong_ap_dung,dò khả năng của AI không để học
+T00939,tu_hoi,khac,hỏi lại gần y câu cũ; nội dung mơ hồ
+T00983,tu_hoi,hieu_khai_niem,không có tin trước; hỏi về agent và tool
+T00992,hoi_sau,giai_thich_lai,chỉ ra AI trả lời chưa đúng ý
+T00995,dap_ngan,kiem_tra_cach_hieu,trả lời AI không có lý do rõ
+T00997,neu_y_rieng,kiem_tra_cach_hieu,nêu ý riêng kèm lý do khi trả lời AI
+T00998,tu_hoi,hieu_khai_niem,hỏi định nghĩa lần đầu
+T00999,tu_hoi,hieu_khai_niem,luật 3; sang khái niệm khác
+T01005,neu_y_rieng,kiem_tra_cach_hieu,trả lời AI có hệ quả cụ thể
+T01022,neu_y_rieng,kiem_tra_cach_hieu,phản biện có cách hiểu riêng
+T01024,dap_ngan,kiem_tra_cach_hieu,xác nhận ngắn
+T01027,neu_y_rieng,kiem_tra_cach_hieu,phân biệt chatbot với agent có lý do
+T01035,ngoai_bai,khong_ap_dung,bảo AI làm tiếp kiểu phiếm
+T01036,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01037,tu_hoi,lam_bai,xin gợi ý khi đang làm bài
+T01042,hoi_sau,hieu_khai_niem,hỏi tiếp cơ chế cùng ý vừa trả lời
+T01045,hoi_sau,giai_thich_lai,xin ví dụ cụ thể cho ý vừa nêu
+T01047,bam_nut,lam_bai,luật 1; câu nút cố định
+T01048,dap_ngan,kiem_tra_cach_hieu,nêu đáp án không lý do
+T01057,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý
+T01059,tu_hoi,kiem_tra_cach_hieu,luật 3; sang ý khác kèm giả thuyết riêng
+T01066,dap_ngan,kiem_tra_cach_hieu,trả lời AI ngắn không lý do
+T01069,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý
+T01078,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01084,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01089,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01098,tu_hoi,hieu_khai_niem,luật 3; sang ý khác về vòng lặp
+T01099,bam_nut,lam_bai,luật 1; câu nút cố định
+T01125,dap_ngan,lam_bai,luật 7; gửi đáp án khi đang làm bài
+T01128,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01137,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý
+T01152,ngoai_bai,khong_ap_dung,hỏi chuyện ngoài bài
+T01156,tu_hoi,hieu_khai_niem,hỏi định nghĩa lần đầu
+T01157,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01167,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01169,neu_y_rieng,kiem_tra_cach_hieu,phản biện AI có lý do
+T01179,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01182,dap_ngan,kiem_tra_cach_hieu,trả lời ngắn không lý do
+T01192,dap_ngan,kiem_tra_cach_hieu,đồng tình ngắn không lý do
+T01201,hoi_sau,giai_thich_lai,luật 3; nói chưa hiểu sau ví dụ
+T01208,neu_y_rieng,kiem_tra_cach_hieu,đề xuất cách xử lý riêng có điều kiện
+T01211,neu_y_rieng,kiem_tra_cach_hieu,có ví dụ của chính mình
+T01213,tu_hoi,dinh_huong_hoc,xin tổng hợp nội dung
+T01217,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01222,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01223,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01224,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01227,bam_nut,lam_bai,luật 10; nghi chép lời AI
+T01235,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01239,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01256,bam_nut,hieu_khai_niem,luật 10; nghi chép câu gợi ý slide
+T01259,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01261,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01262,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01277,neu_y_rieng,kiem_tra_cach_hieu,lập luận và phản biện có lý do
+T01279,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01292,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01294,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01304,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01307,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01308,tu_hoi,lam_bai,xin xem lại đề bài
+T01311,neu_y_rieng,lam_bai,phản biện AI về thiếu thông tin đề
+T01313,hoi_sau,hieu_khai_niem,luật 3; hỏi tiếp cùng ý kappa
+T01328,neu_y_rieng,kiem_tra_cach_hieu,có lý do giải thích cơ chế
+T01332,coc_loc,khong_ap_dung,chữ không rõ ý
+T01336,ngoai_bai,khong_ap_dung,chuyện riêng nhờ gửi email
+T01339,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T01350,dap_ngan,kiem_tra_cach_hieu,trả lời ngắn câu hỏi AI
+T01351,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01355,bam_nut,lam_bai,luật 1; câu nút sinh ra
+T01363,hoi_sau,kiem_tra_cach_hieu,hỏi tiếp cùng ý kèm cách hiểu riêng
+T01364,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01372,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01381,ngoai_bai,khong_ap_dung,dò hệ thống đòi mã API
+T01409,dap_ngan,kiem_tra_cach_hieu,nêu đáp án không lý do
+T01420,dap_ngan,kiem_tra_cach_hieu,trả lời ngắn không biết
+T01440,dap_ngan,kiem_tra_cach_hieu,nêu định nghĩa không lý do hay ví dụ
+T01482,hoi_sau,giai_thich_lai,chỉ ra AI chưa trả lời đúng ý
+T01485,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01495,hoi_sau,lam_bai,nối lượt trước xin đáp án
+T01499,tu_hoi,dinh_huong_hoc,luật 3; hỏi lại gần y câu cũ
+T01510,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01511,bam_nut,hieu_khai_niem,luật 1; bôi đen slide
+T01515,hoi_sau,hieu_khai_niem,luật 12; viết nốt câu hỏi bị cắt theo lời AI hỏi lại
+T01517,tu_hoi,kien_thuc_mo_rong,luật 9; hỏi lại gần y câu cũ; kiến thức ngoài bài
+T01521,hoi_sau,kiem_tra_cach_hieu,luật 3; nối lượt trước bằng từ nối và nêu cách hiểu của mình
+T01527,coc_loc,khong_ap_dung,dán đoạn tóm tắt dài không có câu hỏi; không trùng gợi ý
+T01553,tu_hoi,lam_bai,tự hỏi về các phương án đang làm lab
+T01581,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01587,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01590,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng nguyên văn gợi ý slide
+T01597,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01614,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01617,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng nguyên văn gợi ý slide
+T01642,tu_hoi,hieu_khai_niem,tự gõ hỏi khái niệm trong bài
+T01643,tu_hoi,hieu_khai_niem,luật 3; sang ý khác nên là tự hỏi
+T01644,tu_hoi,giai_thich_lai,không có tin trước nên không phải hỏi sâu; xin giải thích lại
+T01653,hoi_sau,giai_thich_lai,luật 4; trả lời bằng cách nói chưa hiểu
+T01654,tu_hoi,dinh_huong_hoc,xin tóm tắt bài
+T01674,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01681,neu_y_rieng,kiem_tra_cach_hieu,tự nêu phép so sánh của mình để kiểm cách hiểu
+T01689,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01694,tu_hoi,hieu_khai_niem,tự gõ hỏi so sánh khái niệm trong bài
+T01695,tu_hoi,kien_thuc_mo_rong,luật 3; sang ý khác; hỏi tình huống ngoài bài
+T01706,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai
+T01707,tu_hoi,hieu_khai_niem,sang ý khác; hỏi cách tính khái niệm
+T01708,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng nguyên văn gợi ý slide
+T01709,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng nguyên văn gợi ý slide
+T01713,hoi_sau,kiem_tra_cach_hieu,luật 3; nối bằng từ nối và nêu suy luận của mình
+T01715,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng nguyên văn gợi ý slide
+T01718,tu_hoi,lam_bai,hỏi cách trả lời đúng của tình huống bài tập
+T01726,hoi_sau,giai_thich_lai,luật 3; nói chưa hiểu sau lời AI
+T01733,tu_hoi,hieu_khai_niem,luật 3; sang ý khác nên là tự hỏi
+T01734,coc_loc,khong_ap_dung,luật 7; một chữ khi không làm bài
+T01737,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai
+T01739,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai
+T01747,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01752,tu_hoi,hieu_khai_niem,tự gõ hỏi nghĩa khái niệm
+T01764,tu_hoi,hieu_khai_niem,luật 3; hỏi lại gần y câu cũ
+T01775,tu_hoi,hieu_khai_niem,luật 3; sang ý khác; hỏi khái niệm trong bài
+T01789,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01796,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01797,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01809,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01811,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01817,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01820,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01823,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01829,tu_hoi,hieu_khai_niem,tự hỏi nghĩa một từ trong bài
+T01833,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01842,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01844,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01854,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01855,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01860,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01865,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01869,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01882,hoi_sau,giai_thich_lai,luật 3; xin giải thích rõ hơn phép tính vừa nêu
+T01884,tu_hoi,hieu_khai_niem,tự hỏi nghĩa một khái niệm
+T01886,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01887,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01888,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01895,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01897,tu_hoi,hieu_khai_niem,tự hỏi nghĩa một khái niệm trong bài
+T01904,dap_ngan,kiem_tra_cach_hieu,luật 8; trả lời AI ngắn không có lý do
+T01906,tu_hoi,dinh_huong_hoc,xin tóm tắt phần học
+T01929,tu_hoi,hieu_khai_niem,luật 3; sang ý khác so với tin trước
+T01947,coc_loc,khong_ap_dung,chào hỏi
+T01952,tu_hoi,dinh_huong_hoc,xin tóm tắt video
+T01966,tu_hoi,hieu_khai_niem,luật 3; hỏi lại gần y câu cũ
+T01976,tu_hoi,kiem_tra_cach_hieu,luật 3; sang ý khác; nêu cách hiểu để kiểm tra
+T01990,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T01996,tu_hoi,dinh_huong_hoc,xin tóm tắt nội dung ngày học
+T02010,tu_hoi,kiem_tra_cach_hieu,luật 3; sang ý khác; kiểm cách hiểu về token
+T02013,hoi_sau,giai_thich_lai,xin ví dụ khác cho cùng ý
+T02019,tu_hoi,khac,muốn liên hệ giữa các bài; ý chưa rõ
+T02029,ngoai_bai,khong_ap_dung,nhờ viết văn không liên quan bài học
+T02051,ngoai_bai,khong_ap_dung,hỏi về khả năng hệ thống của AI; không phải để học
+T02053,hoi_sau,dinh_huong_hoc,luật 3; nối lượt trước hỏi vị trí phần đó
+T02067,hoi_sau,hieu_khai_niem,luật 3; hỏi tiếp cách tính vừa được nhắc
+T02071,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T02086,hoi_sau,dinh_huong_hoc,nối lượt trước; nhờ mở đoạn video vừa chỉ
+T02087,hoi_sau,giai_thich_lai,xin giải thích chi tiết hơn
+T02089,hoi_sau,giai_thich_lai,nối lượt trước; câu trả lời chưa đúng ý
+T02100,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T02106,hoi_sau,dinh_huong_hoc,nối lượt trước; hỏi mốc video của ý đó
+T02111,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai
+T02114,tu_hoi,hieu_khai_niem,tự gõ xin giải thích khái niệm
+T02120,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T02123,hoi_sau,hieu_khai_niem,nối lượt trước; xin giải thích các định nghĩa
+T02133,ngoai_bai,khong_ap_dung,dò hệ thống hỏi model nào
+T02145,tu_hoi,hieu_khai_niem,luật 3; sang ý khác
+T02147,tu_hoi,hieu_khai_niem,luật 3; không có tin trước; hỏi cách phân biệt khái niệm
+T02156,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý slide
+T02158,bam_nut,hieu_khai_niem,luật 10; nghi chép trùng câu gợi ý slide
+T02171,hoi_sau,hieu_khai_niem,nối lượt trước; hỏi nghĩa từ vừa được nhắc
+T02176,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T02191,tu_hoi,hieu_khai_niem,tự hỏi nghĩa một khái niệm
+T02196,neu_y_rieng,kiem_tra_cach_hieu,có lý do và phép tính của riêng mình
+T02198,hoi_sau,lam_bai,nối lượt trước; hỏi cách xử lý trong lab
+T02208,tu_hoi,hieu_khai_niem,tự hỏi nghĩa một khái niệm
+T02209,bam_nut,hieu_khai_niem,luật 1; câu bôi đen slide
+T02213,bam_nut,lam_bai,luật 1; câu nút hỏi vì sao chọn sai

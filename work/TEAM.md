@@ -3,7 +3,7 @@
 | | Họ tên | GitHub |
 |---|---|---|
 | Người 1 | Đỗ Thị Thanh Bình| ecaep7 |
-| Người 2 | Nguyễn Văn Ba| |
+| Người 2 | Nguyễn Văn Ba| xtraiter |
 
 ## Ai làm phần nào
 
