@@ -33,11 +33,18 @@
 ## Lọc tài khoản (Bước 2)
 Lọc những nhóm nào, dựa vào cột hay hành vi nào, bao nhiêu tài khoản, các số chính đổi bao nhiêu:
 
+- **Bỏ `dev`** (5 tài khoản, 3 có dấu vết): tên nhóm không phải lớp học; bắt đầu từ 16/09 lúc 00:35, trước mọi lớp; hỏi kiểu thử hệ thống (T00003, T00063, T00066). Hai tài khoản dev đứng thứ 1 và thứ 4 trong top nhắn AI: không lọc thì sẽ bị nhận nhầm là pro user.
+- **Bỏ `labcoach-k3`** (21 tài khoản): tài khoản coach, không có dấu vết nào.
+- **Giữ `(không ghi)`** (53 tài khoản, 9 có dấu vết): tin nhắn là hỏi bài thật (T00465, T00528), dùng 1–3 ngày, giống người học hơn là tài khoản test.
+- **Số đổi:** tài khoản 2.115 → 2.089; có dấu vết 686 → 683; tin gửi AI 2.213 → 2.079 (−134 tin, −6%, chỉ từ 3 tài khoản dev); tin/người nhắn AI 7,4 → 7,0; % người hoạt động có nhắn AI 43,6% → 43,5% (gần như không đổi). Kết luận: tài khoản test làm méo số đếm và danh sách người dùng nhiều nhất, ít làm méo tỷ lệ.
+- **Tài khoản chưa từng dùng:** 1.429/2.115 (68%) không có dấu vết nào (gần hết 2A, 2B, AI20K Level 2). Không dùng tổng tài khoản làm mẫu số cho các tỷ lệ hành vi.
+- **Lưu ý:** data gồm hai khoá: lớp 3A, 3B (K4) học từ giữa tháng 9 đến tháng 10, và AI20K học từ 05/11. Cùng `ngay_hoc` nhưng là hai đợt học khác nhau.
+
 ## Năm ngã rẽ (Bước 3)
 
 | # | Ngã rẽ | Phương án chọn | Số | Phương án bỏ | Số | Vì sao chọn |
 |---|---|---|---|---|---|---|
-| N1 | Lọc tài khoản | | | | | |
+| N1 | Lọc tài khoản | Bỏ `dev` + `labcoach-k3`, giữ `(không ghi)` | 683 người có dấu vết · 2.079 tin AI | (a) Không lọc · (b) Bỏ thêm `(không ghi)` | (a) 686 · 2.213 tin · (b) 674 · 2.049 tin | dev là tài khoản đội sản phẩm (tên nhóm, bắt đầu trước mọi lớp, hỏi kiểu thử máy); (không ghi) có hành vi như người học thật nên giữ |
 | N2 | Ai là người hoạt động, trong khoảng thời gian nào | | | | | |
 | N3 | Thế nào là xem hết (và một lượt xem là gì) | | | | | |
 | N4 | Ai dùng Sổ hiểu bài, mẫu số | | | | | |
