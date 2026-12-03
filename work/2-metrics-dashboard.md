@@ -172,6 +172,20 @@ Tính trên tương tác chủ động qua khung chat (`05_tutor_chat.csv`, ghi 
 
 ### C. Phân nhóm người dùng (điền ở Chặng 4)
 
+Định nghĩa chi tiết và kiểm tra tài khoản test ở `4-segments.md`; tính bằng `scripts/phan_nhom.py` (số ở `dashboard/phan_nhom.json`).
+
+| Nhóm | Số người (% / 591) | Xem hết (cặp người × video) | % tin là bấm nút | Có trả lời bạn học AI | Viết sổ | Tin mức 3–4 (mẫu 300) |
+|---|---|---|---|---|---|---|
+| Ghé qua: < 3 ngày học hoặc chỉ 1 tuần | 341 (57,7%) | 13,1% | 18,9% | 1,2% | 2,3% | 17,0% (47 tin) |
+| Học đều: ≥ 3 ngày, ≥ 2 tuần | 188 (31,8%) | 53,8% | 76,9% | 3,2% | 0% | 7,8% (77 tin) |
+| Học chủ động: Học đều + (≥ 5 tin tự viết, hoặc ≥ 2 lần trả lời AI, hoặc ≥ 1 ý sổ) | 62 (10,5%) | 54,4% | 26,9% | 50,0% | 30,6% | 26,2% (122 tin) |
+
+- Biểu đồ mới trên dashboard: thanh chồng **4 mức hoạt động** (0 không về bài, 1 bị động, 2 tự hỏi, 3–4 đào sâu hoặc nêu ý), cho toàn mẫu 300 tin và từng nhóm. Đây là bước 7 của Chặng 3: đưa nhãn lên dashboard.
+- Định nghĩa thẻ "Tự hỏi trợ giảng AI" được sửa: thẻ **vẫn tính** tin cộc lốc và tin chép câu gợi ý slide, nên 30,1% là mức trần (Chặng 3: 25,6% tin không phải bấm nút là `coc_loc` hoặc `ngoai_bai`).
+- Đọc nhanh:
+  - Hai nhóm "đều" xem hết video như nhau (khoảng 54%). Khác nhau ở **độ sâu** khi hỏi AI: 26,2% so với 7,8%.
+  - Nhóm Học đều chạm AI gần như chỉ qua nút bấm (76,9%).
+
 ### Ba insight
 
 | # | Điều thấy (có số) | Vì sao có thể như vậy | Nên làm gì hoặc kiểm gì tiếp |

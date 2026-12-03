@@ -1,0 +1,99 @@
+{
+ "bang": [
+  {
+   "nhom": "Ghé qua",
+   "so_nguoi": 341,
+   "pct": 57.7,
+   "ngay_tb": 1.0,
+   "tuan_tb": 1.0,
+   "video_mo_tb": 2.0,
+   "video_het_tb": 0.0,
+   "ty_le_cap_het": 13.1,
+   "pct_co_tu_viet": 18.8,
+   "tin_tu_viet_tb": 0.7,
+   "pct_tra_loi_ai": 1.2,
+   "pct_bam_nut": 18.9,
+   "pct_viet_so": 2.3,
+   "pct_mo_so": 10.9
+  },
+  {
+   "nhom": "Học đều",
+   "so_nguoi": 188,
+   "pct": 31.8,
+   "ngay_tb": 5.0,
+   "tuan_tb": 3.0,
+   "video_mo_tb": 8.0,
+   "video_het_tb": 1.0,
+   "ty_le_cap_het": 53.8,
+   "pct_co_tu_viet": 26.6,
+   "tin_tu_viet_tb": 0.6,
+   "pct_tra_loi_ai": 3.2,
+   "pct_bam_nut": 76.9,
+   "pct_viet_so": 0.0,
+   "pct_mo_so": 25.5
+  },
+  {
+   "nhom": "Học chủ động",
+   "so_nguoi": 62,
+   "pct": 10.5,
+   "ngay_tb": 6.0,
+   "tuan_tb": 3.0,
+   "video_mo_tb": 13.0,
+   "video_het_tb": 5.0,
+   "ty_le_cap_het": 54.4,
+   "pct_co_tu_viet": 91.9,
+   "tin_tu_viet_tb": 10.6,
+   "pct_tra_loi_ai": 50.0,
+   "pct_bam_nut": 26.9,
+   "pct_viet_so": 30.6,
+   "pct_mo_so": 48.4
+  }
+ ],
+ "do_sau": [
+  {
+   "nhom": "Ghé qua",
+   "so_tin": 47,
+   "muc34": 17.0,
+   "muc01": 55.3
+  },
+  {
+   "nhom": "Học đều",
+   "so_tin": 77,
+   "muc34": 7.8,
+   "muc01": 79.2
+  },
+  {
+   "nhom": "Học chủ động",
+   "so_tin": 122,
+   "muc34": 26.2,
+   "muc01": 42.6
+  }
+ ],
+ "tong": 591,
+ "muc": {
+  "Toàn mẫu 300 tin": {
+   "1 · Bị động": 38.0,
+   "2 · Tự hỏi": 26.7,
+   "0 · Không về bài": 17.7,
+   "3–4 · Đào sâu, nêu ý": 17.7
+  },
+  "Ghé qua (47 tin)": {
+   "0 · Không về bài": 38.3,
+   "2 · Tự hỏi": 27.7,
+   "3–4 · Đào sâu, nêu ý": 17.0,
+   "1 · Bị động": 17.0
+  },
+  "Học đều (77 tin)": {
+   "1 · Bị động": 77.9,
+   "2 · Tự hỏi": 13.0,
+   "3–4 · Đào sâu, nêu ý": 7.8,
+   "0 · Không về bài": 1.3
+  },
+  "Học chủ động (122 tin)": {
+   "1 · Bị động": 36.1,
+   "2 · Tự hỏi": 31.1,
+   "3–4 · Đào sâu, nêu ý": 26.2,
+   "0 · Không về bài": 6.6
+  }
+ }
+}
