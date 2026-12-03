@@ -130,7 +130,7 @@ Tính trên tương tác chủ động qua khung chat (`05_tutor_chat.csv`, ghi 
 
 </details>
 
-- **Số của chúng tôi:** 42,3% cặp người × video xem hết (2.096/4.950); 35,4% người hoạt động xem hết ≥ 1 video (209/590).
+- **Số của chúng tôi:** 42,3% cặp người × video xem hết (2.096/4.950); 35,4% người hoạt động có mở video xem hết ≥ 1 video (209/590; 1 trong 591 người hoạt động không mở video nào).
 - **Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào:**
   - Số theo cặp gần nhau (AI 40,3% với ngưỡng 90%, chúng tôi 42,3% với ngưỡng 80%): cả hai gộp đoạn trùng đúng cách.
   - AI **không lọc** tài khoản `dev`, và mẫu số 686 lấy dấu vết ở mọi file trong toàn kỳ, gồm cả người chỉ đăng nhập và người chỉ học trước 06/10 khi file video chưa ghi. Vì vậy % người xem hết của AI (31,2%) thấp hơn chúng tôi (35,4%): mẫu số có những người không thể có dấu vết video.
@@ -170,7 +170,7 @@ Tính trên tương tác chủ động qua khung chat (`05_tutor_chat.csv`, ghi 
 - **Trợ giảng AI:** tin dồn ở phút 0–1 và phút 2–4 của bài (306 tin phút đầu, 352 tin phút thứ 3); ngày học về sau càng ít tin; 31,8% số tin là bấm nút.
 - **Sổ hiểu bài:** từ 17/11 mỗi ngày 4–11 người mở sổ nhưng chỉ 0–2 người viết; riêng 27/11 vọt lên 45 người mở, 9 người viết, 7 người viết lại.
 
-### C. Phân nhóm người dùng (điền ở Chặng 4)
+### C. Phân nhóm người dùng
 
 Định nghĩa chi tiết và kiểm tra tài khoản test ở `4-segments.md`; tính bằng `scripts/phan_nhom.py` (số ở `dashboard/phan_nhom.json`).
 
