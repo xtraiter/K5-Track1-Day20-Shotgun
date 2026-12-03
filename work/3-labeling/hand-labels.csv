@@ -8,7 +8,7 @@ stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
 7,T01848,bam_nut,bam_nut,bam_nut, 
 8,T00858,ngoai_bai,ngoai_bai,ngoai_bai, 
 9,T00866,dap_ngan,dap_ngan,dap_ngan, 
-10,T00404,ngoai_bai,coc_loc,ngoai_bai, 
+10,T00404,ngoai_bai,coc_loc,ngoai_bai, bao AI im lang de hoc; khong hoi gi ve bai -> ngoai_bai (luat 6)
 11,T00911,dap_ngan,dap_ngan,dap_ngan, 
 12,T01432,neu_y_rieng,dap_ngan,neu_y_rieng, co ly do (khong co tool thi dung)
 13,T00852,tu_hoi,coc_loc,tu_hoi, hoi lai y cau cu
@@ -28,4 +28,4 @@ stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
 27,T01080,hoi_sau,hoi_sau,hoi_sau, 
 28,T02079,bam_nut,bam_nut,bam_nut, 
 29,T00421,tu_hoi,ngoai_bai,tu_hoi, hoi ve lop -> tu_hoi
-30,T02188,bam_nut,tu_hoi,bam_nut, nghi chep
+30,T02188,bam_nut,tu_hoi,bam_nut, nghi chep: van phong giong cau goi y slide nhung khong trung cau nao trong 149 cau (giong nhat 52%) -> chua chac; model v2 gan tu_hoi

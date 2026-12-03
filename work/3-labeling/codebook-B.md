@@ -1,6 +1,8 @@
 # Bộ nhãn B · Người học cần gì khi nhắn AI
 
-Cách dựng: lấy ngẫu nhiên 50 tin sau khi lọc `dev`, `labcoach-k3` (`random_state=20`), đọc hết, ghi các kiểu nhu cầu rồi gộp lại. Không lấy ví dụ từ 30 tin của phiếu gắn tay.
+Cách dựng: lấy ngẫu nhiên 50 tin sau khi lọc `dev`, `labcoach-k3` (`random_state=20`), đọc hết, ghi các kiểu nhu cầu rồi gộp lại. Ví dụ trong bảng được chọn từ toàn bộ file 05 cho rõ nghĩa, không nhất thiết nằm trong 50 tin đó. Không ví dụ nào thuộc 30 tin của phiếu gắn tay.
+
+**Tỷ lệ `khac`:** 2/300 tin (0,7%) trong mẫu 300 do model gắn theo prompt v2 (`labels.csv`), dưới ngưỡng 10%, nên chưa cần tách thêm nhãn.
 
 **Phạm vi:** bộ B đo **nội dung nhu cầu**, không đo mức chủ động (đó là bộ A). Tin bấm nút vẫn được gắn bộ B theo nội dung câu tự điền. Tin bộ A là `coc_loc` hoặc `ngoai_bai` thì bộ B ghi `khong_ap_dung`.
 
