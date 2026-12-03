@@ -2,8 +2,8 @@
 
 | | Họ tên | GitHub |
 |---|---|---|
-| Người 1 | | |
-| Người 2 | | |
+| Người 1 | Đỗ Thị Thanh Bình| ecaep7 |
+| Người 2 | Nguyễn Văn Ba| |
 
 ## Ai làm phần nào
 

@@ -51,33 +51,122 @@ Lọc những nhóm nào, dựa vào cột hay hành vi nào, bao nhiêu tài kh
 | N5 | Thế nào là quay lại | Đếm số ngày có hành vi học (mở video, tin tự viết, thao tác sổ) | ≥ 2 ngày: 65,5%; retention tuần 1/2/3: 67,1% / 60,0% / 42,9% | Đếm số phiên `session_started` (file 02) | ≥ 2 phiên: 55,7%; retention tuần 1/2/3: 50,0% / 31,7% / 21,4% | Một phiên có thể kéo dài nhiều ngày (mở app rồi để tab): 225 người có số ngày học nhiều hơn số phiên, 16 người có học mà 0 phiên. Đếm phiên đánh giá thấp quay lại 17–28 điểm. Tuần 3 chỉ có 14 người, chưa đủ để kết luận |
 
 ## Kiểm tay 10 cặp người × video (Bước 4)
-Khớp … / 10. Những trường hợp lệch và vì sao:
+Mẫu: 10 cặp lấy ngẫu nhiên từ `work/scripts/cap_nguoi_video.csv` (`random_state=20`, code `work/scripts/kiemtay.py`). Đọc dấu vết trước, kết luận, rồi mới xem kết quả luật.
+
+| # | Cặp (ma_hv × video) | Đoạn đã xem (gộp trùng) | Kết luận của tôi | Lý do (ngắn) | Kết quả luật | Khớp? |
+|---|---|---|---|---|---|---|
+| 1 | HV3F24B0 × d01-r1-v05 | không có (0%) | Không | Chỉ mở video | Không | ✓ |
+| 2 | HV913733 × d01-r1-v01 | 0–207,5 (60%) | Không | Xem tới 88,9, tua về 0 xem lại tới 207,5 rồi chuyển tab bỏ | Không | ✓ |
+| 3 | HV62EE78 × d01-r1-v01 | 0–5,4 (2%) | Không | Mở lại sau 9 ngày nhưng không xem thêm | Không | ✓ |
+| 4 | HV3AF2B4 × d05-v01-… | không có (0%) | Không | Chỉ mở video | Không | ✓ |
+| 5 | HV2FBEA3 × d11-r1-v06 | 0–190,1 (100%) | Xem hết | Liền mạch tới `ended`; nhưng 110 giây video phát trong 83 giây thực dù `toc_do_phat = 1.0` | Xem hết | ✓ |
+| 6 | HV372AC3 × d02-r2-v05 | 0–223,8 (100%) | Xem hết | Liền mạch, dừng 5 lần, tới `ended` | Xem hết | ✓ |
+| 7 | HVAB72D7 × d06-r1-v05 | 0–202,6 (100%) | Xem hết | Tua lùi 6 lần xem lại các khúc, tới `ended`; cộng thẳng sẽ > 100% | Xem hết | ✓ |
+| 8 | HV07B86D × d01-r1-v01 | không có (0%) | Không | Chỉ mở video | Không | ✓ |
+| 9 | HVFA5331 × d14-r1-v05 | 0–154,8 (100%) | Xem hết | Xem tới 104,7, tua về 0 xem lại, rồi xem tiếp tới `ended` | Xem hết | ✓ |
+| 10 | HVC058DE × d04-r3-v02 | 0–188,3 (100%) | Xem hết | Chuyển tab 10 phút rồi quay lại xem liền mạch, dừng 9 lần | Xem hết | ✓ |
+
+**Khớp 10/10.** Những trường hợp lệch và vì sao: không có cặp lệch, nhưng kết quả này **chưa đủ mạnh**:
+- Mẫu ngẫu nhiên toàn là ca dễ (0% hoặc 100%), vì phân bố tỷ lệ xem có hai đỉnh (N3: ngưỡng 50%/80%/90% chỉ đổi 45,6%/42,3%/41,1%). Không cặp nào rơi vào vùng khó 60–85% hay "ended nhờ tua". Ca khó đã kiểm riêng ở N3: HV492A32 tua tới cuối trong 11 giây, phát thật 4 giây vẫn có `video_ended`; luật phần đã phát xử lý đúng (0,9% → không xem hết).
+- **Phát hiện về data:** ở cặp 5 (và cặp 7), số giây video đã phát lớn hơn thời gian thực trôi qua dù `toc_do_phat = 1.0`: cột tốc độ có thể không phản ánh đúng tốc độ thật. Luật tính theo giây của video nên không bị ảnh hưởng, nhưng không dùng được cột này để đo "thời gian học thật".
+- Luật không phân biệt được video chạy khi người học không nhìn (cặp 2, 9, 10 có `hidden`): đây là giới hạn của dấu vết, không phải của luật.
 
 ## Đối chiếu với AI (Bước 4)
+Công cụ: Gemini, chế độ không dùng dữ liệu để huấn luyện. Đưa file zip data, hỏi đúng hai câu, không giải thích gì thêm. AI tự viết và chạy code pandas.
+
 **Câu hỏi 1:** "Bao nhiêu % người học xem hết video?"
 - Câu trả lời của AI (dán nguyên):
-- Số của chúng tôi:
-- Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào:
+
+<details><summary>Bấm để xem nguyên văn</summary>
+
+
+```
+
+Do dữ liệu gốc không gắn nhãn sẵn, tỷ lệ phần trăm phụ thuộc vào **luật định nghĩa hành vi** và **mẫu số người học** được chọn:
+
+* **Tổng tài khoản (`01_learners.csv`):** **2.115** người học (phần lớn được tạo hàng loạt theo danh sách lớp).
+* **Người học có hoạt động thực tế (trên bất kỳ file log nào):** **686** người học (trong đó **594** người có mở video trong `04_video_events.csv`).
+
+
+
+---
+
+### 1. Tỷ lệ người học xem hết video
+
+Tùy cách định nghĩa "xem hết" (trình phát chạm giây cuối `video_ended` hay tổng thời lượng thực xem không trùng lặp từ `cac_doan_da_xem` đạt ngưỡng so với `do_dai_giay` ở `03_videos.csv`):
+
+| Cách định nghĩa "xem hết video" | Số người học | % trên 2.115 tài khoản | % trên 686 HV hoạt động | % trên 594 HV mở video |
+| --- | --- | --- | --- | --- |
+| **Xem hết ≥ 1 video** (có sự kiện `video_ended`) | **214** | **10,12%** | **31,20%** | **36,03%** |
+| **Xem hết ≥ 1 video** (thời lượng thực xem ≥ 90%) | **199** | **9,41%** | **29,01%** | **33,50%** |
+| **Xem hết ≥ 1 video** (thời lượng thực xem ≥ 80%) | **211** | **9,98%** | **30,76%** | **35,52%** |
+| **Xem hết ≥ 1 video** (`video_ended` **và** thực xem ≥ 90%) | **194** | **9,17%** | **28,28%** | **32,66%** |
+| **Xem hết tất cả video đã mở** (theo `video_ended`) | **5** | **0,24%** | **0,73%** | **0,84%** |
+
+* **Nếu tính theo lượt mở video (cặp người học – video):** Trong tổng số **5.063** lượt mở video duy nhất, có **2.001** lượt ghi nhận `video_ended` (**39,52%**) và **2.040** lượt có thời lượng thực xem ≥ 90% (**40,29%**).
+
+
+* **Lưu ý dữ liệu:** File `04_video_events.csv` bắt đầu ghi từ **06/10/2026**, và có 6 video trong `03_videos.csv` (ứng với 33 cặp người học – video) bị trống `do_dai_giay`.
+
+
+
+---
+
+### 2. Tỷ lệ người học dùng trợ giảng AI
+
+Tính trên tương tác chủ động qua khung chat (`05_tutor_chat.csv`, ghi từ **16/09/2026**) và tính năng nhờ Snoop nhận xét trong Sổ hiểu bài (`07_notebook_entries.csv` / `08_notebook_events.csv`, ghi từ **17/11/2026**):
+
+| Phạm vi tương tác trợ giảng AI | Số người học | % trên 2.115 tài khoản | % trên 686 HV hoạt động | % trên 594 HV mở video |
+| --- | --- | --- | --- | --- |
+| **Gửi ≥ 1 tin trong `05_tutor_chat.csv**` (hỏi Snoop, trả lời hoặc `@tên` bạn học AI) | **299** | **14,14%** | **43,59%** | **50,34%** |
+| **Được Trợ giảng Snoop trả lời** (`agent_tra_loi == 'Trợ giảng Snoop'`) | **293** | **13,85%** | **42,71%** | **49,33%** |
+| **Chủ động đặt câu hỏi** (`kieu == 'question'`) | **290** | **13,71%** | **42,27%** | **48,82%** |
+| **Chat AI (file 05) HOẶC nhờ Snoop nhận xét Sổ hiểu bài (file 07/08)** | **302** | **14,28%** | **44,02%** | **50,84%** |
+| **Chỉ tương tác với bạn học AI** (`reply` / `mention` trong file 05) | **92** | **4,35%** | **13,41%** | **15,49%** |
+
+* **Hiển thị thụ động:** Có **401** người học (**18,96%** trên 2.115 tài khoản; **58,45%** trên 686 HV hoạt động) từng thấy lời thoại tự động của bạn học AI bật lên trên màn hình (`06_ai_classmate_messages.csv`), nhưng chỉ một phần trong số đó phản hồi lại trong `05_tutor_chat.csv`.
+
+</details>
+
+- **Số của chúng tôi:** 42,3% cặp người × video xem hết (2.096/4.950); 35,4% người hoạt động xem hết ≥ 1 video (209/590).
+- **Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào:**
+  - Số theo cặp gần nhau (AI 40,3% với ngưỡng 90%, chúng tôi 42,3% với ngưỡng 80%): cả hai gộp đoạn trùng đúng cách.
+  - AI **không lọc** tài khoản `dev`, và mẫu số 686 lấy dấu vết ở mọi file trong toàn kỳ, gồm cả người chỉ đăng nhập và người chỉ học trước 06/10 khi file video chưa ghi. Vì vậy % người xem hết của AI (31,2%) thấp hơn chúng tôi (35,4%): mẫu số có những người không thể có dấu vết video.
+  - AI có số `video_ended` là 2.001 cặp và số "ended **và** ≥ 80%" là 1.898 cặp, nhưng **không nhận ra phần chênh**: khoảng 100 cặp có `video_ended` mà không xem hết, vì tua tới cuối (ví dụ HV492A32 phát thật 4 giây).
+  - AI gọi 5.063 là "lượt mở video" nhưng đó là số cặp người × video; số lần mở thật là 10.082. Đây đúng là chỗ lẫn đơn vị ở ngã rẽ N3.
+  - AI đưa 5 định nghĩa × 3 mẫu số mà **không chọn**, nên không trả lời được câu hỏi.
+  - **Bên đúng hơn: chúng tôi**, theo 3 tiêu chí: (1) chỉ tính người học thật; (2) tử số và mẫu số cùng nhóm người, cùng khoảng thời gian; (3) có một con số, một luật, và lý do cho từng lựa chọn.
 
 **Câu hỏi 2:** "Bao nhiêu % người học dùng trợ giảng AI?"
-- Câu trả lời của AI:
-- Số của chúng tôi:
-- Khác ở đâu, vì sao:
-
+- Câu trả lời của AI: xem phần nguyên văn ở trên (AI chọn số nổi bật là 43,59% = 299/686).
+- **Số của chúng tôi:** 30,1% người hoạt động có ≥ 1 tin **tự viết** gửi AI (178/591). Nếu tính cả tin bấm nút: 35,2%.
+- **Khác ở đâu, vì sao:** từ 43,6% của AI xuống 30,1% của chúng tôi qua hai bước:
+  - **43,6% → 35,2%:** lọc `dev` (bỏ 134 tin) và chỉ tính người hoạt động từ 07/10 (N1, N2). Mẫu số của AI có người chỉ chat trong tháng 9 nhưng không có hành vi nào khác được ghi.
+  - **35,2% → 30,1%:** bỏ tin app tự điền khi bấm nút (31,8% số tin). AI coi `kieu = question` là "chủ động đặt câu hỏi", nhưng câu bấm nút cũng có `kieu = question`. AI không đọc phần mô tả data về hai câu tự điền.
+  - AI gộp "nhờ Snoop nhận xét trong sổ" vào "dùng trợ giảng AI": chúng tôi tách ra vì đó là một tính năng khác (đo ở thẻ Sổ hiểu bài).
+  - AI ghi "Chỉ tương tác với bạn học AI" cho 92 người, nhưng code của nó đếm người có **ít nhất một** tin reply hoặc mention, không phải "chỉ".
+  - Bài học: AI ra số nhanh và tính toán đúng, nhưng **không tự chọn** được ở các ngã rẽ, và **không bắt được bẫy** nằm trong ý nghĩa của data (câu bấm nút, `video_ended` do tua, tài khoản dev).
 ## Dashboard (Bước 5)
 
-**Ảnh dashboard:** `dashboard/dashboard.png` · **Nguồn:** link Sheets hoặc Looker Studio (quyền xem), hoặc file trong `dashboard/`
+**Ảnh dashboard:** `dashboard/dashboard.png` · **Nguồn:** `dashboard/dashboard.html` (mở bằng trình duyệt, di chuột xem số), số tổng hợp ở `dashboard/tong_hop.json`, tính bằng `scripts/tong_hop.py`. Phạm vi: 591 người hoạt động, 07/10–30/11, đã lọc `dev` và `labcoach-k3`.
 
 ### A. Tổng quan (tối đa 6 thẻ)
 
-| Thẻ | Con số | Định nghĩa | Mẫu số | Output hay outcome |
-|---|---|---|---|---|
-| | | | | |
+| Thẻ | Con số | Định nghĩa | Mẫu số | Output hay outcome | So với |
+|---|---|---|---|---|---|
+| Activation 7 ngày | 13,9% (82) | Trong 7 ngày từ dấu vết đầu tiên, lần đầu vừa xem ≥ 80% một video vừa có một hành động tự tạo ý cho cùng ngày học | 591 người hoạt động | Outcome | AI20K 15,6% · K4 3,6% (video K4 trước 06/10 không được ghi) |
+| Xem hết video | 42,3% | Cặp người × video có phần đã phát (gộp đoạn trùng) ≥ 80% độ dài | 4.950 cặp người × video | Outcome | Trước 17/11: 39,2% → từ 17/11: 49,0% |
+| Retention tuần 1 | 67,1% (51) | Người đã activation có ≥ 1 ngày học trong tuần thứ 1 sau tuần activation | 76 người activation đủ thời gian quan sát | Output | Tuần 2: 60,0% (60 người) · Tuần 3: 42,9% (chỉ 14 người) |
+| Tự hỏi trợ giảng AI | 30,1% (178) | Người có ≥ 1 tin tự viết gửi AI, không tính tin app tự điền khi bấm nút (31,8% số tin) | 591 người hoạt động | Output | Trước 17/11: 23,1% → từ 17/11: 26,4% |
+| Viết trong Sổ hiểu bài | 8,7% (27) | Người viết ≥ 1 ý chính trong sổ (mở tab không tính) | 311 người hoạt động từ 17/11 | Outcome | Mở tab sổ: 37,0% · 35,9% ý được viết lại sau nhận xét |
+| Hỏi lại cùng một câu (canh chừng) | 26,9% (59) | Tin hỏi lại về cùng câu hay bước (lần ≥ 2) khi đang làm bài | 219 tin có ghi cột này | Chỉ số canh chừng | Trước 17/11: 24,0% → từ 17/11: 29,4% |
+
+**Thẻ "Tự hỏi trợ giảng AI"** không tính tin bấm nút (`bam_nut`). Nếu tính cả tin bấm nút thì là 35,2%.
 
 ### B. Theo tính năng
-- **Video:**
-- **Trợ giảng AI:**
-- **Sổ hiểu bài:**
+- **Video:** 43,7% cặp người × video mở mà không phát giây nào; thêm ~6 điểm bỏ trong 10% đầu; từ 10% đến 90% đường gần phẳng (50,7% → 43,1%). Người học bỏ ngay từ đầu, không bỏ giữa chừng.
+- **Trợ giảng AI:** tin dồn ở phút 0–1 và phút 2–4 của bài (306 tin phút đầu, 352 tin phút thứ 3); ngày học về sau càng ít tin; 31,8% số tin là bấm nút.
+- **Sổ hiểu bài:** từ 17/11 mỗi ngày 4–11 người mở sổ nhưng chỉ 0–2 người viết; riêng 27/11 vọt lên 45 người mở, 9 người viết, 7 người viết lại.
 
 ### C. Phân nhóm người dùng (điền ở Chặng 4)
 
@@ -85,8 +174,8 @@ Khớp … / 10. Những trường hợp lệch và vì sao:
 
 | # | Điều thấy (có số) | Vì sao có thể như vậy | Nên làm gì hoặc kiểm gì tiếp |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | 43,7% cặp người × video **mở mà không phát giây nào**, nhưng ai qua được 10% đầu thì phần lớn xem hết (đường phẳng từ 10% tới 90%) | Người học mở video để xem lướt danh sách bài; hoặc `video_opened` được ghi khi trang tự tải video, không phải khi người học bấm | Kiểm với đội kỹ thuật: `video_opened` sinh ra lúc nào. Nếu là hành vi thật, thử thêm một câu tóm tắt "bài này giúp bạn làm được gì" ở đầu video để kéo người học qua 10% đầu |
+| 2 | Người **tự gõ ≥ 1 câu hỏi** cho AI có mở video ở ≥ 2 tuần: **69,7%** (178 người), so với 42,1% (413 người) ở người không tự gõ. Kiểm **giả thuyết 2: đúng hướng** | Người tự hỏi đang học chủ động; nhưng cũng có thể người vốn chăm thì vừa hỏi nhiều vừa quay lại nhiều (tương quan, chưa phải nhân quả) | So trong cùng nhóm có mức xem video tuần đầu giống nhau; thử gợi ý câu hỏi mở thay cho nút tự điền (hiện 31,8% tin là bấm nút). Canh chỉ số hỏi lại cùng câu, đang tăng 24,0% → 29,4% sau 17/11 |
+| 3 | Từ 17/11, **37,0% mở sổ nhưng chỉ 8,7% viết**; ngày 27/11 vọt lên 45 người mở. Người viết sổ có mở video ≥ 2 ngày: 74,1% so với 59,2%. Kiểm **giả thuyết 3: chưa đủ data** | Chỉ 27 người viết, mới có 2 tuần; người chăm vốn hay viết sổ; 27/11 có thể do lớp nhắc | Hỏi đội lớp có nhắc dùng sổ ngày 27/11 không; theo dõi thêm 2–3 tuần; **lưu đánh giá "Hiểu tốt" của Snoop thành một cột** để đo outcome thật |
 
-Giả thuyết ở Bước 1 được kiểm: đúng, sai, hay chưa đủ data?
+Giả thuyết ở Bước 1 được kiểm: **H1 đúng hướng** (trả lời bạn học AI: 58,0% cặp xem hết so với 39,8%, nhưng chỉ 41 người); **H2 đúng hướng** (69,7% so với 42,1%, là tương quan); **H3 chưa đủ data** (27 người).
